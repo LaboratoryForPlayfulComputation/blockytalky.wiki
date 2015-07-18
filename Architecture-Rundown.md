@@ -34,6 +34,8 @@
     - config.exs, dev.exs
   - runtime config
     - prod.exs, blockytalky.schema.exs, blockytalky.conf (generated from schema)
+
 TODO:
+
 - Tests
 - Third-party Libraries (Elixir libs, Erlang libs python, sonic-pi, release/config).
