@@ -1,4 +1,4 @@
-README -- proliminary instructions
+README -- preliminary instructions
 
 # Commands
 from the `blockytalky/` directory:
