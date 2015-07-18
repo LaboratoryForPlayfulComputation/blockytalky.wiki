@@ -62,3 +62,4 @@ Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/block
 - run `sudo /opt/blockytalky/bin/blockytalky upgrade "<new version number>"`
     - e.g. `sudo /opt/blockytalky/bin/blockytalky upgrade "0.2.2"`
 - make sure /opt/blockytalky/bin/blockytalky has the correct blockytalky version (there was a bug in exrm that sometimes doesn't update it automatically. this file is just a shell script so you can edit it with any text editor.)
+- set config settings in /opt/blockytalky/releases/<version number>/blockytalky.conf
