@@ -18,6 +18,8 @@ If you have Vagrant, ChefDK, and Virtual box (or VMWare) installed, you can:
 
 - clone the repo `git clone http://github.com/tufts-lpc/blockytalky_elixir`
 - `cd blockytalky_elixir/blockytalky`
+- `mix local.hex`
+- `mix deps.get` 
 - `npm install`
     - You may have to do this several times to get the node_modules to install correctly / in the correct order. Specifically `brunch-sass` has issues. use `npm list` to see if you are done or if any modules have errors. It might help to `rm -rf` the node_modules directory and restart `npm install` if you continue to have issues. If in a VM from windows, make a softlink from node_modules to some other directory on your vm because the windows filesystem can't go deep enough for the node_modules path names.
 
