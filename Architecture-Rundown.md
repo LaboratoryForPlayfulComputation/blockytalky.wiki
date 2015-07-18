@@ -1,0 +1,39 @@
+# Layers (Top Down)
+- Web and Client
+  - App.js
+  - App.scss
+  - Vendor (Blockly, Foundation, and Humane)
+  - Templates
+- Realtime communication
+  - channels
+- Web Setup and Config
+  - Router, Web, Views and Controllers
+- DSL and Runtime System layer
+  - DSL
+  - UserState
+- CLI API layers (could be run from iex>)
+  - BrickPi
+  - HardwareDaemon
+  - Music
+  - CommsModule
+- Code Behind / System Servers
+  - BrickPiState
+  - PythonQuerier
+    - /priv/hw_apis (python modules)
+  - LocalListener
+  - DaxListener
+  - Sonic_Pi
+  - RuntimeUtils
+- Phoenix Framework Auto-generated
+  - Endpoint
+  - Repo (Un-used)
+-Release
+  - /rel/relx.config
+- Configuration
+  - compile time config
+    - config.exs, dev.exs
+  - runtime config
+    - prod.exs, blockytalky.schema.exs, blockytalky.conf (generated from schema)
+TODO:
+- Tests
+- Third-party Libraries (Elixir libs, Erlang libs python, sonic-pi, release/config).
