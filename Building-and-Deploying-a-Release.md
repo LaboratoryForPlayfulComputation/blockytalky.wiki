@@ -1,9 +1,9 @@
-Files you will care about:
+# Files you will care about:
 
 - `blockytalky/rel/relx.config`
 - `blockytalky/mix.exs`
 
-Step 0) Environment
+# Step 0) Environment
 
 This step should take around ~15 minutes (sometimes brunch takes a bit to install on a vm)
 
@@ -12,7 +12,7 @@ This step should take around ~15 minutes (sometimes brunch takes a bit to instal
 - Edit `blockytalky/rel/relx.config` so that it is pointing at the un-tar-ed version of the Arm erlang dist (which you have untarred to some location on your dev environment.
 - Make sure you have the phoenix mix commands installed: `sudo mix archive.install https://github.com/phoenixframework/phoenix/releases/download/v0.14.0/phoenix_new-0.14.0.ez`
 
-Step 1) updating the version number
+# Step 1) updating the version number
 
 This step should take 1 minute
 
@@ -22,7 +22,7 @@ in `blockytalky/mix.exs`, update the version number.
 - If this release brings us out of beta, or into a new market (new system supported, commercial release, etc). change the first number and set the second and third numbers to 0. eg 0.1.1 -> 1.0.0
 - If you are fixing a previous release (hotfix), do not change the number, but make a special step listed in Step 2**.
 
-Step 2) Building the release
+# Step 2) Building the release
 
 This step should take ~10 minutes
 
@@ -37,13 +37,15 @@ Notes: This will use the "compile time" configuration located in `blockytalky/co
 
 Make sure there is a runtime config entry in the schema for everything you want from the compile time config or else it may not be hooked up at runtime.
 
-Step 3) Deploying a release
+# Step 3) Deploying a release
+
+This step takes as long as it takes to put the tarball on the raspberry pi (~5 minutes)
 
 Helpful link: https://exrm.readme.io/docs
 
 Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/blockytalky.tar.gz` and then follow the appropriate path below:
 
-Fresh Deploy:
+## Fresh Deploy:
 
 - make a new directory: `sudo mkdir /opt/blockytalky`
 - put the tarball in that directory
@@ -53,9 +55,7 @@ Fresh Deploy:
     - to set sonic pi to start on boot, add `@sonic-pi` to `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart` and use `sudo raspi-config` to boot into desktop mode (sonicpi is a gui application)
 - add `/opt/blockytalky/bin/blockytalky start` to your start script. the blockytalky executable can take other commands, run it with no args to see them. blockytalky must be run by root or with sudo for brick pi and grove pi to work
 
-Upgrade:
-
-This step takes as long as it takes to put the tarball on the raspberry pi (~5 minutes)
+## Upgrade:
 
 - make a new directory `sudo mkdir /opt/blockytalky/releases/<new version number>/`
 - drop the tarball in that directory
