@@ -47,15 +47,7 @@ Helpful link: https://exrm.readme.io/docs
 
 Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/blockytalky.tar.gz` and then follow the appropriate path below:
 
-## Fresh Deploy:
-
-- make a new directory: `sudo mkdir /opt/blockytalky`
-- put the tarball in that directory
-- untar the tarball `tar -xzvf blockytalky.tar.gz`
-- set config settings in /opt/blockytalky/releases/<version number>/blockytalky.conf
-- make sure appropriate system resources are available. 
-    - to set sonic pi to start on boot, add `@sonic-pi` to `sudo nano /etc/xdg/lxsession/LXDE-pi/autostart` and use `sudo raspi-config` to boot into desktop mode (sonicpi is a gui application)
-- add `/opt/blockytalky/bin/blockytalky start` to your start script. the blockytalky executable can take other commands, run it with no args to see them. blockytalky must be run by root or with sudo for brick pi and grove pi to work
+## [[Installing BlockyTalky on a Clean Pi]]
 
 ## Upgrade:
 -  drop the tarball in `/opt/blockytalky`
