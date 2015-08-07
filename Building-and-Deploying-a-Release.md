@@ -11,7 +11,7 @@ This step should take around ~15 minutes (sometimes brunch takes a bit to instal
 - Make sure you have brunch installed: `which brunch`. If not, install it with `sudo npm install -g brunch`.
 - Make sure you have the Arm version of erlang (it is bundled in this repo as erlang.tar.gz).
 - Edit `blockytalky/rel/relx.config` so that it is pointing at the un-tar-ed version of the Arm erlang dist (which you have untarred to some location on your dev environment.
-- Make sure you have the phoenix mix commands installed: `sudo mix archive.install https://github.com/phoenixframework/phoenix/releases/download/v0.14.0/phoenix_new-0.14.0.ez`
+- Make sure you have the phoenix mix commands installed: `sudo mix archive.install https://github.com/phoenixframework/phoenix/releases/download/v0.14.0/phoenix_new-0.16.0.ez`
 
 # Step 1) updating the version number
 
