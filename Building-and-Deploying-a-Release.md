@@ -58,11 +58,10 @@ Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/block
 - add `/opt/blockytalky/bin/blockytalky start` to your start script. the blockytalky executable can take other commands, run it with no args to see them. blockytalky must be run by root or with sudo for brick pi and grove pi to work
 
 ## Upgrade:
+-  drop the tarball in `/opt/blockytalky`
+- `sudo tar xvfz blockytalky.tar.gz`
+-  update the config in releases/#.#.#/blockytalky.config
+  - if the config keys have not changed since the previous release, you can just copy it over.
 
-- make a new directory `sudo mkdir /opt/blockytalky/releases/<new version number>/`
-- drop the tarball in that directory
-- run `sudo /opt/blockytalky/bin/blockytalky upgrade "<new version number>"`
-    - e.g. `sudo /opt/blockytalky/bin/blockytalky upgrade "0.2.2"`
-- make sure /opt/blockytalky/bin/blockytalky has the correct blockytalky version (there was a bug in exrm that sometimes doesn't update it automatically. this file is just a shell script so you can edit it with any text editor.)
-- set config settings in /opt/blockytalky/releases/<version number>/blockytalky.conf. For synth, change the supported hardware to none then reboot the system
+
 
