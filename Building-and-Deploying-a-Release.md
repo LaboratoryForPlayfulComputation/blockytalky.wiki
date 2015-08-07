@@ -1,3 +1,4 @@
+You only need to run these steps if you are building a new release. To install or upgrade from a [prebuilt release](https://github.com/tufts-LPC/blockytalky_elixir/releases/latest), use the instructions on the readMe: also posted: [[Installing BlockyTalky on a Clean Pi]]
 # Files you will care about:
 
 - `blockytalky/rel/relx.config`
