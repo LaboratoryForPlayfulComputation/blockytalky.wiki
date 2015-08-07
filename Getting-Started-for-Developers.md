@@ -5,7 +5,7 @@ README -- preliminary instructions
 - elixir
 - npm
 
-If you have Vagrant, ChefDK, and Virtual box (or VMWare) installed, you can:
+You may install these in a linux or Mac environment, but if you have Vagrant, ChefDK, and Virtual box (or VMWare) installed, you can:
 - clone the repo
 - install the following vagrant plugins
     - vagrant-berkshelf (>= 4.0.4)
@@ -27,7 +27,7 @@ If you have Vagrant, ChefDK, and Virtual box (or VMWare) installed, you can:
 
 from the `blockytalky/` directory:
 
-- `sudo iex -S mix phoenix.server` runs the webserver and then gives you an iex> repl.
+- `sudo iex -S mix phoenix.server` runs the webserver and then gives you an `iex>` repl.
 - `sudo iex -S mix` runs just the backend code (no webserver / Phoenix.Endpoint). Useful if you want to debug something but don't want to compile the js / css using brunch.
 - `sudo mix fileLogging` sets up a syslog /var/log/blockytalky.log for you for development (only for ubuntu / debian systems or vms).
 
