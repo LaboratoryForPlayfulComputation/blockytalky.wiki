@@ -1,4 +1,3 @@
-README -- preliminary instructions
 # Pre-reqs
 
 - erlang
