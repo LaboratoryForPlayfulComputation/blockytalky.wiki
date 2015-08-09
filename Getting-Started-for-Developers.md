@@ -15,12 +15,15 @@ You may install these in a linux or Mac environment, but if you have Vagrant, Ch
 
 # Getting Started
 
-- clone the repo `git clone http://github.com/tufts-lpc/blockytalky_elixir`
-- `cd blockytalky_elixir/blockytalky`
+If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if on your host machine, then clone the repo at `git clone http://github.com/tufts-lpc/blockytalky_elixir && cd blockytalky_elixir/blockytalky`, then follow the remaining steps:
+
 - `mix local.hex`
 - `mix deps.get` 
+- `sudo npm install -g brunch
 - `npm install`
-    - You may have to do this several times to get the node_modules to install correctly / in the correct order. Specifically `brunch-sass` has issues. use `npm list` to see if you are done or if any modules have errors. It might help to `rm -rf` the node_modules directory and restart `npm install` if you continue to have issues. If in a VM from windows, make a softlink from node_modules to some other directory on your vm because the windows filesystem can't go deep enough for the node_modules path names.
+    - You may have to do this several times to get the node_modules to install correctly / in the correct order. Specifically `brunch-sass` has issues. use `npm list` to see if you are done or if any modules have errors. It might help to `rm -rf` the `node_modules` directory and restart `npm install` if you continue to have issues. 
+    - If in a vagrant VM from _windows_ host machine, make a softlink from node_modules to some other directory on your vm because the windows filesystem can't go deep enough for the node_modules path names. `mkdir ~/node_modules && ln -s ~/node_modules node_modules`
+
 
 # Commands
 
