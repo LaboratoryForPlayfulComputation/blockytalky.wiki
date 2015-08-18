@@ -13,7 +13,7 @@ cd /opt/blockytalky
 # https://github.com/tufts-LPC/blockytalky_elixir/releases/latest
 sudo wget https://github.com/tufts-LPC/blockytalky_elixir/releases/download/v#.#.#/blockytalky.tar.gz
 sudo tar xvfz blockytalky.tar.gz
-# edit the config to enable / disable music and specific hardware
+# edit the config to enable / disable music and specific hardware, change url.host
 sudo nano releases/#.#.#/blockytalky.conf
 # add: /opt/blockytalky/bin/blockytalky start
 sudo nano /etc/rc.local
