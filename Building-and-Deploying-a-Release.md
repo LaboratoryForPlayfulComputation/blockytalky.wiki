@@ -30,10 +30,14 @@ in `blockytalky/mix.exs`, update the version number.
 This step should take ~10 minutes
 
 In the `blockytalky/` directory, run the following commands:
-- `sudo mix deps.get` # this makes sure that libraries are up to date.
 - `sudo brunch build --production` # this compiles the EMScript 6 js into plain-old js and the SCSS/SASS into CSS
 - `sudo MIX_ENV=prod mix phoenix.digest` # this packages up the compiled static assets into tar.gz for compact/fast deployment
 - `sudo MIX_ENV=prod mix release --verbosity=verbose` #this compiles all libraries and your code and makes a new release in the `blockytalky/rel/` directory
+
+In one helpful copy-paste:
+<code><pre>
+sudo brunch build --production && sudo MIX_ENV=prod mix phoenix.digest && sudo MIX_ENV=prod mix release --verbosity=verbose
+</pre></code>
 
 **If you are not using a new release number, I advice to `rm -rf` (delete) the directory in releases that contains the release of the same number. sometimes `sudo mix release.clean` works. If you want to delete all releases and start fresh, just delete the `blockytalky/rel/blockytalky` folder. It won't hurt anything.
 
