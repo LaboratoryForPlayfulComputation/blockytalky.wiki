@@ -14,6 +14,7 @@ This step should take around ~15 minutes (sometimes brunch takes a bit to instal
 - Make sure you have the phoenix mix commands installed: `sudo mix archive.install https://github.com/phoenixframework/phoenix/releases/download/v0.14.0/phoenix_new-0.16.0.ez`
 - Make sure the mix dependencies in your build environment are up to date
   - `sudo mix deps.get && sudo mix deps.upgrade --all`
+
 # Step 1) updating the version number
 
 This step should take 1 minute
