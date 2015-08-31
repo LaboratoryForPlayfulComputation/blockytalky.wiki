@@ -29,7 +29,7 @@ If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if
 
 from the `blockytalky/` directory:
 
-- `sudo iex -S mix phoenix.server` runs the webserver and then gives you an `iex>` repl.
+- `sudo iex -S mix phoenix.server` runs the webserver (by default, on port 4000) and then gives you an `iex>` repl.
 - `sudo iex -S mix` runs just the backend code (no webserver / Phoenix.Endpoint). Useful if you want to debug something but don't want to compile the js / css using brunch.
 - `sudo mix fileLogging` sets up a syslog /var/log/blockytalky.log for you for development (only for ubuntu / debian systems or vms).
 
