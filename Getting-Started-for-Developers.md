@@ -28,6 +28,7 @@ If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if
 # Commands
 
 from the `blockytalky/` directory:
+*Note*: leave off the sudo in the all of the commands in this document if using a Mac.
 
 - `sudo iex -S mix phoenix.server` runs the webserver (by default, on port 4000) and then gives you an `iex>` repl.
 - `sudo iex -S mix` runs just the backend code (no webserver / Phoenix.Endpoint). Useful if you want to debug something but don't want to compile the js / css using brunch.
