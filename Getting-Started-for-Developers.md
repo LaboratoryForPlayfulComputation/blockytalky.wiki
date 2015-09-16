@@ -28,6 +28,7 @@ If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if
 # Commands
 
 from the `blockytalky/` directory:
+
 *Note*: leave off the sudo in the all of the commands in this document if using a Mac.
 
 - `sudo iex -S mix phoenix.server` runs the webserver (by default, on port 4000) and then gives you an `iex>` repl.
