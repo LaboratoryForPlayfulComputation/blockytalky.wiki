@@ -1,1 +1,28 @@
-https://docs.google.com/a/colorado.edu/document/d/1oM7WKQ_Wu9Z2szDl7bkpK9ODFXjGrWjFfzrVb7Pj6iU/edit?usp=sharing
+Pop SD card out and insert into computer
+
+How to copy image to SD card
+NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want 
+Unmount Boot by going into Disk Utility and unmounting there
+expand zip file before copying to SD card
+pull up terminal
+type in “diskutil list”
+look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4
+Go to downloads directory on command line “cd “Downloads/”
+type in sudo dd if-bt_”version of your img” of=/dev/rdisk4 bs=1m
+NOTE: Linux is “bs=1M”
+will ask for admin password
+some macs and distros of linux will show you progress if you type in “control + t”
+boot off of card
+Eject SD Card (either from Finder or Disk Utility)
+boot up Pi device. If wifi with name called “CoderConfig” pops up, then your Pi can’t connect to the wifi that you want it to ….. :(
+Fret not, we have a solution! :D.  Go to network preferences, connect to the CoderConfig wifi ,and look for the IP Address under “Status” of network preferences. 
+ssh in and change settings
+ssh into pi.
+username is pi
+password is same as LPC wifi
+go into etc directory
+go to raspberry pi software config tool
+expand file system
+change hostname to whatever fun name we’ve called the pi
+enable console? (believe it was 3rd option)
+finish and reboot 
