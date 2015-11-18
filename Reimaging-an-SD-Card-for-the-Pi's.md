@@ -16,7 +16,7 @@ look for partition with windows “FAT_32 boot” and Linux partition in this ex
 
 Go to downloads directory on command line “cd “Downloads/”
 
-type in sudo dd if-bt_”version of your img” of=/dev/rdisk4 bs=1m
+type in sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m
 
 NOTE: Linux is “bs=1M”
 
