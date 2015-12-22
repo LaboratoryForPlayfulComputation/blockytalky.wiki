@@ -9,8 +9,8 @@ You only need to run these steps if you are building a new release. To install o
 This step should take around ~15 minutes (sometimes brunch takes a bit to install on a vm)
 
 - Make sure you have brunch installed: `which brunch`. If not, install it with `sudo npm install -g brunch`.
-- Make sure you have the Arm version of erlang (it is bundled in this repo as erlang.tar.gz).
-- Edit `blockytalky/rel/relx.config` so that it is pointing at the un-tar-ed version of the Arm erlang dist (which you have untarred to some location on your dev environment.
+- Make sure you have the Arm version of erlang (>= 18.1) (it is bundled in this repo as erlang.tar.gz).
+- Edit `blockytalky/rel/relx.config` so that it is pointing at the un-tar-ed version of the Arm erlang (which you have untarred to some location on your dev environment.
 - Make sure you have the phoenix mix commands installed: `sudo mix archive.install https://github.com/phoenixframework/phoenix/releases/download/v0.14.0/phoenix_new-0.16.0.ez`
 - Make sure the mix dependencies in your build environment are up to date
   - `sudo mix deps.get && sudo mix deps.update --all`
@@ -27,16 +27,19 @@ in `blockytalky/mix.exs`, update the version number.
 
 # Step 2) Building the release
 
-This step should take ~10 minutes
-
+This step should take ~2 minutes
+### Short Version
+- make sure the code compiles: `MIX_ENV=prod mix compile`
+- run the mix task to make a build in rel/blockytalky/releases/#.#.#: `mix blockytalky.release`
+### Step by Step and Details (if you need them)
 In the `blockytalky/` directory, run the following commands:
-- `sudo brunch build --production` # this compiles the EMScript 6 js into plain-old js and the SCSS/SASS into CSS
-- `sudo MIX_ENV=prod mix phoenix.digest` # this packages up the compiled static assets into tar.gz for compact/fast deployment
-- `sudo MIX_ENV=prod mix release --verbosity=verbose` #this compiles all libraries and your code and makes a new release in the `blockytalky/rel/` directory
+- `brunch build --production` # this compiles the EMScript 6 js into plain-old js and the SCSS/SASS into CSS
+- `MIX_ENV=prod mix phoenix.digest` # this packages up the compiled static assets into tar.gz for compact/fast deployment
+- `MIX_ENV=prod mix release --verbosity=verbose` #this compiles all libraries and your code and makes a new release in the `blockytalky/rel/` directory
 
 In one helpful copy-paste:
 <code><pre>
-sudo brunch build --production && sudo MIX_ENV=prod mix phoenix.digest && sudo MIX_ENV=prod mix release --verbosity=verbose
+brunch build --production && MIX_ENV=prod mix phoenix.digest && MIX_ENV=prod mix release --verbosity=verbose
 </pre></code>
 
 **If you are not using a new release number, I advice to `rm -rf` (delete) the directory in releases that contains the release of the same number. sometimes `sudo mix release.clean` works. If you want to delete all releases and start fresh, just delete the `blockytalky/rel/blockytalky` folder. It won't hurt anything.
@@ -60,6 +63,8 @@ Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/block
 - `sudo tar xvfz blockytalky.tar.gz`
 -  update the config in `running-config/blockytalky.conf
   - if the config keys have not changed since the previous release, you can just copy it over.
+
+Please update and tag master with the release number and then add the blockytalky.tar.gz to the release tag under the github releases tab. Thank you!
 
 
 
