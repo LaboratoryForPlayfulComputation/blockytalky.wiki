@@ -67,7 +67,7 @@ Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/block
 ## Upgrade:
 -  drop the tarball in `/opt/blockytalky`
 - `sudo tar -xvzf blockytalky.tar.gz`
--  update the config in `running-config/blockytalky.conf
+-  update the config in `/opt/blockytalky/releases/<version_number>/blockytalky.conf
   - if the config keys have not changed since the previous release, you can just copy it over.
 
 Please update and tag master with the release number and then add the blockytalky.tar.gz to the release tag under the github releases tab. Thank you!
