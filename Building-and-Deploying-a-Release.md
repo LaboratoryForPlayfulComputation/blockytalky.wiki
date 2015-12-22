@@ -7,6 +7,7 @@ You only need to run these steps if you are building a new release. To install o
 # Step 0) Environment
 
 !Should Only need to do once!
+
 This step should take around ~15 minutes (sometimes brunch takes a bit to install on a vm)
 
 - Make sure you have brunch installed: `which brunch`. If not, install it with `sudo npm install -g brunch`.
@@ -29,10 +30,14 @@ in `blockytalky/mix.exs`, update the version number.
 # Step 2) Building the release
 
 This step should take ~2 minutes
+
 ### Short Version
+
 - make sure the code compiles: `MIX_ENV=prod mix compile`
 - run the mix task to make a build in rel/blockytalky/releases/#.#.#: `mix blockytalky.release`
+
 ### Step by Step and Details (if you need them)
+
 In the `blockytalky/` directory, run the following commands:
 - `brunch build --production` # this compiles the EMScript 6 js into plain-old js and the SCSS/SASS into CSS
 - `MIX_ENV=prod mix phoenix.digest` # this packages up the compiled static assets into tar.gz for compact/fast deployment
