@@ -66,7 +66,7 @@ Grab the tarball in `blockytalky/rel/blockytalky/releases/<version number>/block
 
 ## Upgrade:
 -  drop the tarball in `/opt/blockytalky`
-- `sudo tar xvfz blockytalky.tar.gz`
+- `sudo tar -xvzf blockytalky.tar.gz`
 -  update the config in `running-config/blockytalky.conf
   - if the config keys have not changed since the previous release, you can just copy it over.
 
