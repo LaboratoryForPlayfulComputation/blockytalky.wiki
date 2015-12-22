@@ -6,6 +6,7 @@ You only need to run these steps if you are building a new release. To install o
 
 # Step 0) Environment
 
+!Should Only need to do once!
 This step should take around ~15 minutes (sometimes brunch takes a bit to install on a vm)
 
 - Make sure you have brunch installed: `which brunch`. If not, install it with `sudo npm install -g brunch`.
