@@ -36,7 +36,9 @@ __Note: Please change all instances of Javascript | Python | etc.   to Elixir__
 ## Writing and Returning the Code Gen
 When generating code, you are writing either valid elixir or BT DSL code (which is structured as valid elixir).
 The code you generate can go into two places:
+
 1) The top level of the module, as if your block is recursively called by anyone. This is for blocks like "when_*, while_*, start, repeatedly, and def*" for example:
+
 <pre><code>
 defmodule Blockytalky.UserCode do
   use Blockytalky.DSL
@@ -52,6 +54,9 @@ defmodule Blockytalky.UserCode do
   end
 end
 </code></pre>
+
 For these blocks, at then end of your `Blockly.Elixir['block name']` definition, please add the code you generated to the top level macros like: `Blockly.Elixir.macros_.push(code);`
 
-For all other blocks, such as those that generate the code between the do ... end of these top level blocks, simply `return [code, ORDER_BLOCKLY_TAG;]` [replacing the blockly order tag with the proper one](https://developers.google.com/blockly/custom-blocks/operator-precedence). Many times: `return code;` is sufficient.
+2) For all blocks, such as those that generate the code between the do ... end of these top level blocks, simply `return [code, ORDER_BLOCKLY_TAG;]` [replacing the blockly order tag with the proper one](https://developers.google.com/blockly/custom-blocks/operator-precedence). Many times: `return code;` is sufficient.
+
+Note: returning code for top level macros probably won't do anything weird since their blocks are typically not nested inside other blocks, thus they return code to no one.
