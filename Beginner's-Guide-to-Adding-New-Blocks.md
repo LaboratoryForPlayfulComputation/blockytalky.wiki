@@ -60,3 +60,9 @@ For these blocks, at then end of your `Blockly.Elixir['block name']` definition,
 2) For all blocks, such as those that generate the code between the do ... end of these top level blocks, simply `return [code, ORDER_BLOCKLY_TAG;]` [replacing the blockly order tag with the proper one](https://developers.google.com/blockly/custom-blocks/operator-precedence). Many times: `return code;` is sufficient.
 
 Note: returning code for top level macros probably won't do anything weird since their blocks are typically not nested inside other blocks, thus they return code to no one.
+
+# Debugging
+
+At any time, if you want to test to make sure your block's code is generating proper elixir, you can print the workspace using chrome's developer tools by:
+* Right clicking anywhere on the blockytalky app page and clicking inspect
+* In the javascript console enter: `Blockly.Elixir.workspaceToCode(App.workspace)`
