@@ -61,5 +61,3 @@ UserState offers the runtime APIs that Blockytalky.DSL consumes with its macros 
 All the handlers are literally just pattern matching on commands to mutate state.
 Handle_call returns a value and is synchronous
 Handle_cast is fire-and-forget and is asynchronous.
-
-All of the message
