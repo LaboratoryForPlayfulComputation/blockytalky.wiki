@@ -10,19 +10,19 @@ expand zip file before copying to SD card
 
 pull up terminal
 
-type in “diskutil list”
+type in `diskutil list`
 
 look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4
 
-Go to downloads directory on command line “cd “Downloads/”
+Go to downloads directory on command line `cd Downloads/`
 
-type in sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m
+type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`
 
-NOTE: Linux is “bs=1M”
+NOTE: Linux is `bs=1M`
 
 will ask for admin password
 
-some macs and distros of linux will show you progress if you type in “control + t”
+some macs and distros of linux will show you progress if you press “control + t"
 
 boot off of card
 
