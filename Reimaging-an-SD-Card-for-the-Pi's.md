@@ -1,8 +1,8 @@
+### How to copy image to SD card
+
+_NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want _
+
 Pop SD card out and insert into computer
-
-How to copy image to SD card
-
-NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want 
 
 Unmount Boot by going into Disk Utility and unmounting there
 
@@ -27,6 +27,8 @@ some macs and distros of linux will show you progress if you type in “control 
 boot off of card
 
 Eject SD Card (either from Finder or Disk Utility)
+
+###Connecting to the Pi
 
 boot up Pi device. If wifi with name called “CoderConfig” pops up, then your Pi can’t connect to the wifi 
 that you want it to ….. :(
