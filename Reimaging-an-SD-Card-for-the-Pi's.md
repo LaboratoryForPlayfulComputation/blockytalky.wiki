@@ -1,27 +1,27 @@
-##Things you will need
-* BlockyTalky coder image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img
+##What you will need
+* Download latest BlockyTalky coder image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img
 * BlockyTalky synth + an SD card
 
 ## How to copy image to SD card
-
-_NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want_
+_NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want_  
+_These instructions are for OSX and Linux_
 
 * Pop SD card out and insert into computer  
 * Unmount Boot (or CODER) by going into Disk Utility and unmounting there  
-* expand zip file before copying to SD card  
+* expand downloaded zip file before copying to SD card  
 * pull up terminal   
 * type in `diskutil list`  
-* look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4  
-* Go to downloads directory on command line `cd Downloads/`  
-* type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`  
-* NOTE: Linux is `bs=1M`   
-* some macs and distros of linux will show you progress if you press “control + t"  
-* boot off of card  
+* look for partition with both windows “FAT_32 boot” and Linux partition in this example, we have dev4  
+* Go to downloads directory on command line `cd ~/Downloads/`  
+* type in `sudo dd if=bt_”IMAGE VERSION”.img of=/dev/rdisk4 bs=1m`  
+* NOTE: on Linux it is `bs=1M` not `bs=1m`  
+* some macs and linux distros will show you progress if you press “control + t"  
+* boot off of SD card  
 * Eject SD Card (either from Finder or Disk Utility)  
 
 ##Connecting to the Pi
 
-If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks  
+If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks 
 Go to network preferences and connect to the CoderConfig wifi
 
 ####SSHing into the Pi
