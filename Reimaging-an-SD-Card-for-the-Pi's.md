@@ -1,5 +1,5 @@
 ##What you will need
-* Download latest BlockyTalky coder image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img
+* Download BlockyTalky coder image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img
 * BlockyTalky synth + an SD card
 
 ## How to copy image to SD card
