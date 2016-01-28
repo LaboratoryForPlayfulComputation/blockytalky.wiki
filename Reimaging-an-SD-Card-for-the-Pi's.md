@@ -23,12 +23,12 @@ If the above steps were done correctly, when the Pi is booted up a wifi named "C
 Go to network preferences, connect to the CoderConfig wifi ,and look for the IP Address under “Status” of network preferences    
 
 ####SSHing into the Pi
-If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
-ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
-password is same as LPC wifi  
-go into etc directory  `cd /etc`
-go to raspberry pi software config tool `sudo raspi-config`  
-Choose the option expand file system  
-Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi (ex. roadrunner)  
-Go to the third option and then highlight enable console and press OK  
-Select finish and reboot 
+* If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
+* ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
+* password is same as LPC wifi  
+* go into etc directory  `cd /etc`
+* go to raspberry pi software config tool `sudo raspi-config`  
+* Choose the option expand file system  
+* Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi (ex. roadrunner)  
+* Go to the third option and then highlight enable console and press OK  
+* Select finish and reboot 
