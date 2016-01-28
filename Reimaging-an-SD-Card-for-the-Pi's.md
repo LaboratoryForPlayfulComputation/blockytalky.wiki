@@ -32,6 +32,6 @@ password is same as LPC wifi
 go into etc directory  `cd /etc`
 go to raspberry pi software config tool `sudo raspi-config`  
 Choose the option expand file system  
-Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi (ex. roadrunner) 
+Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi (ex. roadrunner)  
 Go to the third option and then highlight enable console and press OK  
 Select finish and reboot 
