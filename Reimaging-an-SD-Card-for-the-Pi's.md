@@ -2,20 +2,18 @@
 
 _NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want_
 
-Pop SD card out and insert into computer  
-Unmount Boot (or CODER) by going into Disk Utility and unmounting there  
-expand zip file before copying to SD card  
-pull up terminal   
-type in `diskutil list`  
-look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4  
-Go to downloads directory on command line `cd Downloads/`  
-type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`  
-NOTE: Linux is `bs=1M`  
-
-will ask for admin password  
-some macs and distros of linux will show you progress if you press “control + t"  
-boot off of card  
-Eject SD Card (either from Finder or Disk Utility)  
+* Pop SD card out and insert into computer  
+* Unmount Boot (or CODER) by going into Disk Utility and unmounting there  
+* expand zip file before copying to SD card  
+* pull up terminal   
+* type in `diskutil list`  
+* look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4  
+* Go to downloads directory on command line `cd Downloads/`  
+* type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`  
+* NOTE: Linux is `bs=1M`   
+* some macs and distros of linux will show you progress if you press “control + t"  
+* boot off of card  
+* Eject SD Card (either from Finder or Disk Utility)  
 
 ##Connecting to the Pi
 
