@@ -18,9 +18,10 @@ _NOTE: this process will delete everything on the SD card ,so make sure that you
 ##Connecting to the Pi
 
 If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks  
-Go to network preferences, connect to the CoderConfig wifi ,and look for the IP Address under “Status” of network preferences    
+Go to network preferences and connect to the CoderConfig wifi
 
 ####SSHing into the Pi
+* After you've connected to CoderConfig, look for the IP Address under “Status” of network preferences    
 * If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
 * ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 * password is same as LPC wifi  
