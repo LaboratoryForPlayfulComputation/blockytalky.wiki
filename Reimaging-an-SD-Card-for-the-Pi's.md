@@ -2,31 +2,20 @@
 
 _NOTE: this process will delete everything on the SD card ,so make sure that you copy any custom code that you want _
 
-Pop SD card out and insert into computer
+Pop SD card out and insert into computer  
+Unmount Boot (or CODER) by going into Disk Utility and unmounting there  
+expand zip file before copying to SD card  
+pull up terminal   
+type in `diskutil list`  
+look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4  
+Go to downloads directory on command line `cd Downloads/`  
+type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`  
+NOTE: Linux is `bs=1M`  
 
-Unmount Boot by going into Disk Utility and unmounting there
-
-expand zip file before copying to SD card
-
-pull up terminal
-
-type in `diskutil list`
-
-look for partition with windows “FAT_32 boot” and Linux partition in this example, we have dev4
-
-Go to downloads directory on command line `cd Downloads/`
-
-type in `sudo dd if=bt_”version of your img” of=/dev/rdisk4 bs=1m`
-
-NOTE: Linux is `bs=1M`
-
-will ask for admin password
-
-some macs and distros of linux will show you progress if you press “control + t"
-
-boot off of card
-
-Eject SD Card (either from Finder or Disk Utility)
+will ask for admin password  
+some macs and distros of linux will show you progress if you press “control + t"  
+boot off of card  
+Eject SD Card (either from Finder or Disk Utility)  
 
 ###Connecting to the Pi
 
@@ -34,24 +23,15 @@ boot up Pi device. If wifi with name called “CoderConfig” pops up, then your
 that you want it to ….. :(
 
 Fret not, we have a solution! :D.  Go to network preferences, connect to the CoderConfig wifi ,and look 
-for the IP Address under “Status” of network preferences. 
+for the IP Address under “Status” of network preferences.   
 
-ssh in and change settings
-
-ssh into pi.
-
-username is pi
-
-password is same as LPC wifi
-
-go into etc directory
-
-go to raspberry pi software config tool
-
-expand file system
-
-change hostname to whatever fun name we’ve called the pi
-
-enable console? (believe it was 3rd option)
-
+ssh in and change settings  
+ssh into pi `ssh pi@<IP_ADDRESS>`  
+username is pi  
+password is same as LPC wifi  
+go into etc directory  
+go to raspberry pi software config tool `sudo raspi-config`  
+expand file system  
+Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi  
+Go to the third option and then highlight enable console and press OK  
 finish and reboot 
