@@ -23,15 +23,15 @@ boot up Pi device. If wifi with name called “CoderConfig” pops up, then your
 that you want it to ….. :(
 
 Fret not, we have a solution! :D.  Go to network preferences, connect to the CoderConfig wifi ,and look 
-for the IP Address under “Status” of network preferences.   
+for the IP Address under “Status” of network preferences.  
 
-ssh in and change settings  
-ssh into pi `ssh pi@<IP_ADDRESS>`  
-username is pi  
+####SSHing into the Pi
+If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1 ** 
+ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 password is same as LPC wifi  
-go into etc directory  
+go into etc directory  `cd /etc`
 go to raspberry pi software config tool `sudo raspi-config`  
-expand file system  
+Choose the option expand file system  
 Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi  
 Go to the third option and then highlight enable console and press OK  
-finish and reboot 
+Select finish and reboot 
