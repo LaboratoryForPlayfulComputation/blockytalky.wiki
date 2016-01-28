@@ -19,11 +19,8 @@ Eject SD Card (either from Finder or Disk Utility)
 
 ##Connecting to the Pi
 
-boot up Pi device. If wifi with name called “CoderConfig” pops up, then your Pi can’t connect to the wifi 
-that you want it to ….. :(
-
-Fret not, we have a solution! :D.  Go to network preferences, connect to the CoderConfig wifi ,and look 
-for the IP Address under “Status” of network preferences.  
+If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks  
+Go to network preferences, connect to the CoderConfig wifi ,and look for the IP Address under “Status” of network preferences    
 
 ####SSHing into the Pi
 If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
