@@ -13,8 +13,9 @@ _These instructions are for OSX and Linux_
 * type in `diskutil list`  
 * look for partition with both windows “FAT_32 boot” and Linux partition in this example, we have dev4  
 * Go to downloads directory on command line `cd ~/Downloads/`  
-* type in `sudo dd if=bt_v0.4.1.img of=/dev/rdisk4 bs=1m` 
-* if using a version different than above, replace v0.4.1 with the correct version number 
+* type in `sudo dd if=bt_v0.4.1.img of=/dev/rdisk4 bs=1m`
+* NOTE: in this example we are using dev4, but if you are not then replace `of=/dev/rdisk4` with the correct number to avoid corrupting important data! 
+* NOTE: if using a version different than above, replace v0.4.1 with the correct version number 
 * NOTE: on Linux it is `bs=1M` not `bs=1m`  
 * some macs and linux distros will show you progress if you press “control + t"  
 * boot off of SD card  
