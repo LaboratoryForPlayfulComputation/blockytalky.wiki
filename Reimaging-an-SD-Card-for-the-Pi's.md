@@ -26,7 +26,7 @@ Fret not, we have a solution! :D.  Go to network preferences, connect to the Cod
 for the IP Address under “Status” of network preferences.  
 
 ####SSHing into the Pi
-If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1** 
+If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
 ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 password is same as LPC wifi  
 go into etc directory  `cd /etc`
