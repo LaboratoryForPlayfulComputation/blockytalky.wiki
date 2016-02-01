@@ -37,7 +37,7 @@ _These instructions are for OSX and Linux_
 * go into etc directory  `cd /etc`
 * go to raspberry pi software config tool `sudo raspi-config` 
 ![](http://s14.postimg.org/wwia7zzsx/raspiconfig.png) 
-* Choose the option expand file system  
+* Choose the option "Expand Filesystem"  
 * Go to "Advanced Settings" and then change hostname to whatever we updated in the hostname.txt file earlier 
 * Go to the third option and then highlight enable console and press OK  
 * Select finish and reboot 
