@@ -31,6 +31,8 @@ Go to network preferences and connect to the CoderConfig wifi
 * If the IP address of the CoderConfig device is, for example, **192.168.0.28**, you will want to ssh into **192.168.0.1**  
 * ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 * password is same as LPC wifi  
+* cd into the BOOT partition `cd /boot`
+* edit the file "hostname.txt" and update it with the name labeled on the synthesizer
 * go into etc directory  `cd /etc`
 * go to raspberry pi software config tool `sudo raspi-config`  
 * Choose the option expand file system  
