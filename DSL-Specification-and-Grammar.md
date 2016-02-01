@@ -43,5 +43,100 @@ end
 ## Hardware
 ## Messaging
 ## Music
+The music macros use Elixir pattern matching to Transform a simplified, declaritive syntax for making melodies into Sonic Pi programs as followes:
+<pre><code>
+start do
+  cue :melody
+end
+defmotif :melody do
+  play :C4 4
+  play :D4 4
+  play :E4 4
+end
+</code></pre>
+
+into:
+<pre><code>
+start do
+  motif(:melody) |> cue
+end
+def motif(:melody) do
+  my_melody = []
+  my_melody = my_melody ++ SonicPi.play(:E4, 4) # returns a string snippet of a sonic pi program
+  ...
+  my_melody
+end
+def motif(a), do: error "no motif named #{a}"
+def cue(list_of_sonic_pi_program_snippets) do
+  list_of_sonic_pi_program_snippets |> clean_up |> concat |> send_to_sonic_pi
+end
+</code></pre>
+
+Without expanding start do to show how it turns the call to cue into a lambda and passes it to the runtime system, you can see how the music macros build musical DSL programs to send to a third party service in such a way that 
+  - doesn't crash the student's program if stuff goes wrong
+  - hides the nasty details of writing sonic pi code in elixir
+
+It is trivial to replace the guts of the macros defmotif, cue, etc. (quote do ... end) with other function calls without:
+- getting rid of the library code they call for reuse
+- having to change the blocks or textual dsl patterns the students use.
+
+For any less-drastic modication, such as manipulating the duration or pitch values via transformation, you just need to keep in mind the context you're macro will appear in. For example, if your DSL code looks like this:
+<pre><code>
+defmotif :melody do
+  shift_pitch :up, 3, :half_step do
+    play :E4, 4
+  end
+end
+</code></pre> 
+
+Notice that your new macro `shift_pitch` is going to occur inside of the defmotif macro and will be invoked when defmotif `unquote(body)`'s. 
+
+In this particular example, the body is unquoted inside of a generated function definition, so it might be good to introduce a var! that the `play` macros can read from to know what to do.
+
+You could also instead decorate the entire motif using an `@attribute`. But also think about edge cases, specifically if you recursively have multiple macros of the same as valid such as:
+<pre><code>
+defmotif :melody do
+  shift_pitch :up, 3, :half_step do
+    play :C4, 1
+    shift_pitch :up, 3, :half_step do
+      play :C4, 1
+    end
+  end
+end
+</code></pre>
+Especially when introducing new vars!
+
 # Adding a macro / function
+## How macros work (in blockytalky)
+It is highly recommended to read _Metaprogramming Elixir_ by Chris McCord, but please consider the following 5000ft view.
+## Correspondence to Blocks
+Each top level block (that is rounded block) should correspond to a top level macro. These top level blocks tend to have a body in which you can click together a sub-routine, so do macros want to capture a body inside of a `do ... end`. 
+## Format
+If you are familiar with the art and craft of _Compilers_ then you may view programming languages typically as an assembly line that looks like: `Lexing -> Parsing -> AST -> Intermediate Representation (AST) -> Target (ASM)`. Metaprogramming in elixir is not much different, except we get to benefit from the following rules:
+
+- All DSLs in Elixir must also be valid elixir (syntactically), so the elixir parser/lexer can give us an AST for free
+- Our target in this case is also Elixir, it is just special Elixir that is knowledgeable of our runtime system that we don't want kids writing code in at first glance (like giving a kid OpenGL to start with, yeesh!)
+- Elixir provides the constructs defmacro to pattern match on incoming ASTs and quote/unquote to generate new ones from code
+
+So our assembly line now looks like: `AST -> AST` and takes the form of a collection of `defmacro`s.
+
+## Structure of a BlockyTalky Macro
+A blockytalky macro's purpose is to abstract away interacting with the [[UserState and Runtime System]]. They are found in `blockytalky/lib/blockytalky/lang/dsl.ex`
+
+So they generally have the same form:
+<pre><code>
+# Pattern matches on an AST and returns an AST using quote do .... end
+defmacro myMacro(param1, param2, ..., do: body) do
+  # When the student code is compiled (but not yet run) you can do stuff here in the DSL context
+  quote do
+    #this is the code that is going to replace whatever myMacro was
+    # Interact with the runtime system when the student code is run, etc.
+    # Interact with the rest of the language compiled so far using Module.get_attribute and Module.put_attribute outside of a function
+    # or use var!() if inside of a function
+    # use unquote(body) to recursively inject the code the macro was wrapping
+  end #returns the AST as generated inside of the quote do ... end
+end
+</code></pre>
+
+What this code does is that anytime the compiled code that is using Blockytalky.DSL encounters a macro, it replaces its insides with the insides returned by turing the `quote do ... end` into an AST.
 # Modifying or altering the system
