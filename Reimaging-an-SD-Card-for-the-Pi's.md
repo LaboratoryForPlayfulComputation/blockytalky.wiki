@@ -51,7 +51,7 @@ At this point we can only use BlockyTalky in our browser when we are connected t
   * Your browser may barf at you and tell you your connection is unsafe, but don't worry about this and tell your browser to let you continue to the site
 ![](http://postimg.org/image/ce8fcy803/)
 * In the upper right hand corner click the little gear settings button
-![](http://postimg.org/image/pcfgka1gb/)
+![](http://s17.postimg.org/67c7aimsf/coder2.png)
 * Click the "Wifi Setup" button
 * If you are prompted for a password, it is the same password we use for LPC network login
 * Choose your preferred network from the list of available networks
