@@ -49,10 +49,10 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 * In the upper right hand corner, click "More Options" and select "Coder" from the list of options
 * This will navigate you to the Coder Configuration page
   * Your browser may barf at you and tell you your connection is unsafe, but don't worry about this and tell your browser to let you continue to the site
-![](http://s23.postimg.org/kqfzlaj8b/coder.jpg)
 * In the upper right hand corner click the little gear settings button
-![](http://s11.postimg.org/3zcmpvxr7/coder2.png)
+![](http://s23.postimg.org/kqfzlaj8b/coder.jpg)
 * Click the "Wifi Setup" button
+![](http://s11.postimg.org/3zcmpvxr7/coder2.png)
 * If you are prompted for a password, it is the same password we use for LPC network login
 * Choose your preferred network from the list of available networks
   * Coder will take a minute or two to reconfigure and reboot
