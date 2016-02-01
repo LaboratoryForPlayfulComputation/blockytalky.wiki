@@ -21,10 +21,11 @@ _These instructions are for OSX and Linux_
 * boot off of SD card  
 * Eject SD Card (either from Finder or Disk Utility)  
 
-##Connecting to the Pi
+##Configuring and Connecting to the Pi
 
-If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks 
-Go to network preferences and connect to the CoderConfig wifi
+* If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks 
+* Go to network preferences and connect to the CoderConfig wifi
+* To test your connection point your browser to http://coder/ (might be http://coder.local) or http://192.169.0.1, the BlockyTalky web interface should appear
 
 ####SSHing into the Pi
 * After you've connected to CoderConfig, look for the IP Address under “Status” of network preferences    
@@ -32,10 +33,26 @@ Go to network preferences and connect to the CoderConfig wifi
 * ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 * password is same as LPC wifi  
 * cd into the BOOT partition `cd /boot`
-* edit the file "hostname.txt" and update it with the name labeled on the synthesizer
+* edit the file "hostname.txt" and update it with the name labeled on the synthesizer (ex. roadrunner)
 * go into etc directory  `cd /etc`
 * go to raspberry pi software config tool `sudo raspi-config`  
 * Choose the option expand file system  
-* Go to "Advanced Settings" and then change hostname to whatever fun name we’ve called the pi (ex. roadrunner)  
+* Go to "Advanced Settings" and then change hostname to whatever we updated in the hostname.txt file earlier 
 * Go to the third option and then highlight enable console and press OK  
 * Select finish and reboot 
+* Instead of pointing your browser to http://coder/ you will now be able to replace coder with whatever you updated the hostname to (ex. http://roadrunner/)
+
+####Changing the WiFi network
+At this point we can only use BlockyTalky in our browser when we are connected to the CoderConfig wifi network, but we can change this so that we can use BlockyTalky with ANY available wifi network.
+
+* Point your browser to the URL you've been using in the previous steps (ex. http://roadrunner/)
+* In the upper right hand corner, click "More Options" and select "Coder" from the list of options
+* This will navigate you to the Coder Configuration page
+  * Your browser may barf at you and tell you your connection is unsafe, but don't worry about this and tell your browser to let you continue to the site
+* In the upper right hand corner click the little gear settings button
+* Click the "Wifi Setup" button
+* If you are prompted for a password, it is the same password we use for LPC network login
+* Choose your preferred network from the list of available networks
+  * Coder will take a minute or two to reconfigure and reboot
+* Disconnect from the CoderConfig network and connect to the network you chose in the previous step
+* If things worked correctly you should be able to connect to BlockyTalky using your new URL and wifi network. Yay!
