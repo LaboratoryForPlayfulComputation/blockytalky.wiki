@@ -35,7 +35,8 @@ _These instructions are for OSX and Linux_
 * cd into the BOOT partition `cd /boot`
 * edit the file "hostname.txt" and update it with the name labeled on the synthesizer (ex. roadrunner)
 * go into etc directory  `cd /etc`
-* go to raspberry pi software config tool `sudo raspi-config`  
+* go to raspberry pi software config tool `sudo raspi-config` 
+![](http://s14.postimg.org/wwia7zzsx/raspiconfig.png) 
 * Choose the option expand file system  
 * Go to "Advanced Settings" and then change hostname to whatever we updated in the hostname.txt file earlier 
 * Go to the third option and then highlight enable console and press OK  
