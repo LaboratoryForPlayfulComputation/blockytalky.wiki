@@ -33,6 +33,7 @@ _These instructions are for OSX and Linux_
 * ssh in with the username 'pi' `ssh pi@<IP_ADDRESS>`  
 * password is same as LPC wifi  
 * cd into the BOOT partition `cd /boot`
+* cd into the coder_settings directory `cd coder_settings`
 * edit the file "hostname.txt" and update it with the name labeled on the synthesizer (ex. roadrunner)
 * go into etc directory  `cd /etc`
 * go to raspberry pi software config tool `sudo raspi-config` 
