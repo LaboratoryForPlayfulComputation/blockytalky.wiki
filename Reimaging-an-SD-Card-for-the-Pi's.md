@@ -42,6 +42,9 @@ _These instructions are for OSX and Linux_
 * Go to the third option and then highlight enable console and press OK  
 * Select finish and reboot 
 * Instead of pointing your browser to http://coder.local/ you will now be able to replace coder with whatever you updated the hostname to (ex. http://roadrunner.local/)
+* For the synths you will want to reenable SonicPi to start up on boot, to do that you
+  * Edit  `/etc/xdg/lxsession/LXDE-pi/autostart` and add the line `@sonic-pi`
+  *Run `sudo raspi-config` and enable boot to desktop GUI mode.
 * For other configuration steps please visit https://github.com/LaboratoryForPlayfulComputation/blockytalky/wiki/Installing-BlockyTalky-on-a-Clean-Pi
 
 ####Changing the WiFi network
