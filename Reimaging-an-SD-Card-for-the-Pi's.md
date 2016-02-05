@@ -23,6 +23,7 @@ _These instructions are for OSX_
 ##Configuring and Connecting to the Pi
 
 * If the above steps were done correctly, when the Pi is booted up a wifi named "CoderConfig" should show up on your list of networks 
+  * If you are connecting to LPC wifi, then the CoderConfig wifi won't show up and you can just go to http://coder.local/
 * Go to network preferences and connect to the CoderConfig wifi
 * To test your connection point your browser to http://coder.local/ or http://192.169.0.1, the BlockyTalky web interface should appear
 
