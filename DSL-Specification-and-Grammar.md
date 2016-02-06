@@ -1,4 +1,13 @@
 TODO
+  - Fill out more sections
+  - Put in some ideas for testing
+  - put in examples
+
+# Resources
+
+  - A great quick getting started resource this this article by Saša Jurić
+    - http://theerlangelist.com/article/macros_1
+
 # Purpose
 The purpose of the textual BlockyTalky DSL layer is to have a (near) 1-to-1 correspondence with the block language. By making the block language <-> the DSL, we hope users can sketch programs in the block language and discover the API visually, see what code that turns into textually, and then modify, add new elixir code, etc.
 
