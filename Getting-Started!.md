@@ -77,11 +77,11 @@ Motif
 Cue  
 
 ####Making your first sounds
-Click on the "Music" drawer and select "Motifs", find the block that says "Create the motif:". Drag it into your workspace.
+Click on the "Music" drawer and select "Motifs", find the block that says "Create the motif:". Drag it into your workspace.  
 ![](http://i.imgur.com/f3tZJCU.png)  
 
-A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.
-![http://i.imgur.com/NBrh8Kn.png]
+A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.  
+![](http://i.imgur.com/NBrh8Kn.png)
 
 
 
