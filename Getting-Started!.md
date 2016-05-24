@@ -1,3 +1,5 @@
+Hello! Welcome to the amazing world of BlockyTalky. I, Annie, will be your guide. If you are here you are probably wondering how to get started using BlockyTalky. Well let's begin...  
+
 ##You will need
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
