@@ -69,15 +69,19 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 ####Intro
 On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program.
 
-Blocks
-Drawer
-BT
-Motif
-Cue
+Blocks  
+Drawer  
+Workspace  
+BT  
+Motif  
+Cue  
 
 ####Making your first sounds
-Click on the "Music" drawer and select "Motifs", find the block that says "Create the motif:"
-![](http://i.imgur.com/f3tZJCU.png)
+Click on the "Music" drawer and select "Motifs", find the block that says "Create the motif:". Drag it into your workspace.
+![](http://i.imgur.com/f3tZJCU.png)  
+
+A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.
+![http://i.imgur.com/NBrh8Kn.png]
 
 
 
