@@ -77,7 +77,7 @@ Motif
 Cue  
 
 ####Making your first sounds
-Click on the "Music" drawer and select "Motifs", find the block that says "Create the motif:". Drag it into your workspace.  
+Click on the "Music" drawer and select "Motifs", find the "create motif "block. Drag it into your workspace.  
 ![](http://i.imgur.com/f3tZJCU.png)  
   
 A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.  
@@ -87,5 +87,8 @@ A play block can take a few different types of arguments. It is capable of under
 ![](http://i.imgur.com/iLfVMU1.png) ![](http://i.imgur.com/VSBX4DD.png) ![](http://i.imgur.com/gBeskgA.png) 
   
 
-
+Okay, now put a "play" block inside of your "create the motif:" block. You should end up with something like this
+![](http://i.imgur.com/YoPODN7.png)  
+  
+Now that we've created our first motif, we need a way to tell our program when to play it. Open the drawer labeled "Time" and drag the "When I start" block into your workspace. Now go back to the "Music" drawer and select "Actions", find the "cue motif" block and drag it into your "When I start" block. Your workspace should now look like this
 ![](http://i.imgur.com/lfSrJms.png)
