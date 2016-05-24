@@ -81,7 +81,11 @@ Click on the "Music" drawer and select "Motifs", find the block that says "Creat
 ![](http://i.imgur.com/f3tZJCU.png)  
 
 A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.  
-![](http://i.imgur.com/NBrh8Kn.png)
+![](http://i.imgur.com/NBrh8Kn.png)  
+A play block can take a few different types of arguments. It is capable of understanding MIDI notes, pitches, and also our own finger number system. For example, all of these will produce the same sounds:  
+![](http://i.imgur.com/iLfVMU1.png)  
+![](http://i.imgur.com/VSBX4DD.png)  
+![](http://i.imgur.com/gBeskgA.png)  
 
 
 
