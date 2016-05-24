@@ -82,10 +82,8 @@ Click on the "Music" drawer and select "Motifs", find the block that says "Creat
 
 A BlockyTalky motif is a sequence of musical commands. With them you can create melodies, bass lines, drum tracks, etc using other Music blocks. Now, go to the "Motifs" drawer again and find the "play ___ for ___ beats" block.  
 ![](http://i.imgur.com/NBrh8Kn.png)  
-A play block can take a few different types of arguments. It is capable of understanding MIDI notes, pitches, and also our own finger number system. For example, all of these will produce the same sounds:  
-![](http://i.imgur.com/iLfVMU1.png)  
-![](http://i.imgur.com/VSBX4DD.png)  
-![](http://i.imgur.com/gBeskgA.png)  
+A play block can take a few different types of arguments. It is capable of understanding MIDI notes, pitches, and also our own finger number system. For example, each of the blocks below will produce the same sounds. The first one is using MIDI numbers, and in MIDI 60 is equivalent to middle C. The second example is using pitch notes, the default is middle octave (i.e. "C" is equivalent to "C4", but "C5" would be an octave higher). The last example is using a "play in key" block where the user selects what key they want to compose in. The user can then use the numbers 1-7, and each of those numbers will map to a particular note within the key. 
+![](http://i.imgur.com/iLfVMU1.png) ![](http://i.imgur.com/VSBX4DD.png) ![](http://i.imgur.com/gBeskgA.png) 
 
 
 
