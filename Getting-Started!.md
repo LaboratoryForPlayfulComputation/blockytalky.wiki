@@ -64,3 +64,5 @@ At this point we can only use BlockyTalky in our browser when we are connected t
   * Coder will take a minute or two to reconfigure and reboot
 * Disconnect from the CoderConfig network and connect to the network you chose in the previous step
 * If things worked correctly you should be able to connect to BlockyTalky using your new URL and wifi network. Yay!
+
+## Writing your first BlockyTalky program
