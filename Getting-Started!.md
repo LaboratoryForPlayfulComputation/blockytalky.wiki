@@ -1,7 +1,7 @@
-##What you will need
-* Download BlockyTalky image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img and unzip
+##You will need
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
+* Downloaded and unzipped BlockyTalky image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img  
 
 ## Installation
 _NOTE: this process will delete everything on the SD card_  
@@ -67,15 +67,15 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 
 ## Writing your first BlockyTalky program
 ####Intro
-On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program.
+On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program. Here's a few terms you should know before we continue:  
 
-Blocks  
-Drawer  
-Workspace  
-BT  
-Motif  
-Cue  
-
+Blocks -   
+Drawer - contains different kinds of blocks  
+Workspace - the main work area where you drag the blocks and create programs  
+BTU - stands for BlockyTalky Unit  
+Motif - a musical construct  
+Cue - trigger a motif    
+  
 ####Making your first sounds
 Click on the "Music" drawer and select "Motifs", find the "create motif "block. Drag it into your workspace.  
 ![](http://i.imgur.com/f3tZJCU.png)  
