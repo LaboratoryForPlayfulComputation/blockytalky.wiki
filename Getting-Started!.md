@@ -44,8 +44,8 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 * If things worked correctly you should be able to connect to BlockyTalky using your new URL and wifi network. Yay!
 
 ## Writing your first BlockyTalky program
-####Intro
-On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program. Here's a few terms you should know before we continue:  
+####BlockyTalky Jargon
+Here's a few terms you should know before we continue:  
 
 **Blocks** - pieces that connect to each other to create code  
 **Drawer** - contains different kinds of blocks  
@@ -55,6 +55,8 @@ On the lefthand side you will see a menu bar with options like "Time", "BT Messa
 **Cue** - trigger a motif    
   
 ####Making your first sounds
+On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program.  
+
 #####Motif blocks
 Click on the "Music" drawer and select "Motifs", find the "create motif "block. Drag it into your workspace.  
 ![](http://i.imgur.com/f3tZJCU.png)  
