@@ -92,3 +92,5 @@ Okay, now put a "play" block inside of your "create the motif:" block. You shoul
   
 Now that we've created our first motif, we need a way to tell our program when to play it. Open the drawer labeled "Time" and drag the "When I start" block into your workspace. Now go back to the "Music" drawer and select "Actions", find the "cue motif" block and drag it into your "When I start" block. Your workspace should now look like this  
 ![](http://i.imgur.com/lfSrJms.png)
+  
+Now you're ready to make some music! In the top menu bar click "Upload" and then "Run", you should hear your motif play.
