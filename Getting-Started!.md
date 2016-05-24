@@ -6,22 +6,13 @@ Hello! Welcome to the amazing world of BlockyTalky. I, Annie, will be your guide
 * Downloaded and unzipped BlockyTalky image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img  
 
 ## Installation
-_NOTE: this process will delete everything on the SD card_  
-
-#####OSX
+* Install Etcher, an OS image flasher available for Linux, Windows, and OSX http://www.etcher.io/
 * Pop SD card out of the pi and insert into your computer using a microSD card reader
-* Open the Disk Utility application and unmount Boot on the SD card 
-* pull up terminal   
-* type the command `diskutil list`  
-* a list of different disk partitions will show up. Look for the partition with both windows “FAT_32 boot” and Linux partition in this example, we have dev4  
-* Using the command line navigate to the directory where you unzipped the image, for example if you downloaded the img file to the Downloads folder, you would use `cd ~/Downloads/`
-* now type the command `sudo dd if=bt_v0.4.1.img of=/dev/rdisk4 bs=1m`
-  * because we are using `sudo`, the terminal will prompt you to type in your user password
-  * in this example we are using dev4, but if you are not then replace `of=/dev/rdisk4` with the correct number to avoid corrupting important data! 
-  * if using a version different than above, replace v0.4.1 with the correct version number 
-  * on Linux it is `bs=1M` not `bs=1m`  
-* the terminal will seem frozen, but it's not. Some macs and linux distros will show you progress if you press “control + t". This may take a few minutes.    
-* Eject SD Card (either from Finder or Disk Utility)
+* Run Etcher
+* Select the BlockyTalky img file in step 1
+* Select the Pi SD card in step 2
+* Flash it! 
+* Safely eject SD Card when done  
 * Insert SD Card into the pi and insert your USB WiFi adapter into a free USB port on the pi
 
 ##Setting up WiFi
