@@ -1,6 +1,6 @@
 Hello! Welcome to the amazing world of BlockyTalky. I, Annie, will be your guide. If you are here you are probably wondering how to get started using BlockyTalky. Well let's begin...  
 
-##You will need
+## Things you will need
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
 * Downloaded and unzipped BlockyTalky image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img  
@@ -71,12 +71,12 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 ####Intro
 On the lefthand side you will see a menu bar with options like "Time", "BT Messaging", "Music", etc. This is where you will find all of the blocks to use to build your BlockyTalky program. Here's a few terms you should know before we continue:  
 
-Blocks -   
-Drawer - contains different kinds of blocks  
-Workspace - the main work area where you drag the blocks and create programs  
-BTU - stands for BlockyTalky Unit  
-Motif - a musical construct  
-Cue - trigger a motif    
+**Blocks** - pieces that connect to each other to create code  
+**Drawer** - contains different kinds of blocks  
+**Workspace** - the main work area where you drag the blocks and create programs  
+**BTU** - stands for BlockyTalky Unit  
+**Motif** - a musical construct  
+**Cue** - trigger a motif    
   
 ####Making your first sounds
 #####Motif blocks
