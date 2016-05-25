@@ -9,9 +9,9 @@ Hello! Welcome to the amazing world of BlockyTalky. I, Annie, will be your guide
 * Install Etcher, an OS image flasher available for Linux, Windows, and OSX http://www.etcher.io/
 * Pop SD card out of the pi and insert into your computer using a microSD card reader
 * Run Etcher
-* Select the BlockyTalky img file for step 1
-* Select the Pi SD card for step 2
-* Flash it! 
+* Select the BlockyTalky img file in step 1
+* Select the Pi SD card in step 2
+* Flash it! (This will take a few minutes)
 * Safely eject SD Card when done  
 * Insert SD Card into the pi and insert your USB WiFi adapter into a free USB port on the pi
 
