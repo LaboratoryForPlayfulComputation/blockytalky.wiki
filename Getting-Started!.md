@@ -29,7 +29,7 @@ If you only own one raspberry pi and would like to experiment with both music an
 * To test your connection point your browser to http://coder/, the BlockyTalky web interface should appear
 
 ####Renaming your Pi
-* insert the SD into your computer, and edit the file `/boot/coder_settings/hostname.txt`
+* insert the SD into your computer, and edit the file `/coder_settings/hostname.txt`
 * update it with the name you'd like to name the device (ex. "bubbles")
 * navigate into the /etc directory,  `cd /etc`
 * Now, once the Pi finishes booting up, instead of pointing your browser to http://coder/ you will now be able to replace coder with whatever you updated the hostname to (ex. http://bubbles/)
