@@ -1,16 +1,20 @@
-Hello! Welcome to the amazing world of BlockyTalky. I, Annie, will be your guide. If you are here you are probably wondering how to get started using BlockyTalky. Well let's begin...  
+Hello! Welcome to the amazing world of BlockyTalky. If you are here you are probably wondering how to get started using BlockyTalky. Well let's begin...  
 
 ## Things you will need
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
-* Downloaded and unzipped BlockyTalky image for release v0.4.1 https://tufts.box.com/bt-0-4-1-img  
+* Downloaded and unzipped BlockyTalky image
+  * [synths](https://drive.google.com/file/d/0B9_6eGUCtKeqTDBSdHVOOXJiNHM/view?usp=sharing)  
+  * [sensors]  
+  * [hybrid]  
+
 
 ## Installation
 * Install Etcher, an OS image flasher available for Linux, Windows, and OSX http://www.etcher.io/
 * Pop SD card out of the pi and insert into your computer using a microSD card reader
 * Run Etcher
-* Select the BlockyTalky img file in step 1
-* Select the Pi SD card in step 2
+* For step 1, select the BlockyTalky img file you downloaded earlier
+* For step 2, select the Pi SD card
 * Flash it! (This will take a few minutes)
 * Safely eject SD Card when done  
 * Insert SD Card into the pi and insert your USB WiFi adapter into a free USB port on the pi
