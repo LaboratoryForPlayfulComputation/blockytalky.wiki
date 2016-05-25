@@ -4,9 +4,9 @@ Hello! Welcome to the amazing world of BlockyTalky. If you are here you are prob
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
 * Downloaded and unzipped BlockyTalky image. You have three different images to choose from. 
-  * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://drive.google.com/open?id=0B9_6eGUCtKeqTDBSdHVOOXJiNHM)  
-  * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://drive.google.com/open?id=0B9_6eGUCtKeqUEhhTDJVYkZMVVE)  
-  * The "hybrid" image supports both music and sensors. Download hybrid image [here]  
+  * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://goo.gl/y04KK0)  
+  * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/bExdruE)  
+  * The "hybrid" image supports both music and sensors. Download hybrid image [here](https://goo.gl/70Ys9B)  
 
 If you only own one raspberry pi and would like to experiment with both music and sensors, then the hybrid might be for you. If you own multiple raspberry pis and want to experiment with networking then mixing and matching the images is your best bet!
 
