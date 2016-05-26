@@ -6,7 +6,7 @@ Hello! Welcome to the amazing world of BlockyTalky. If you are here you are prob
 * [BrickPi](http://www.dexterindustries.com/brickpi/) board if you wish to have support for LEGO sensors, if you just want to make music without sensors then you don't need it
 * Downloaded and unzipped BlockyTalky image. You have three different images to choose from. 
   * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://goo.gl/y04KK0)  
-  * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/bExdruE)  
+  * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/z2uPt3)  
   * The "hybrid" image supports both music and sensors. Download hybrid image [here](https://goo.gl/70Ys9B)  
 
 If you only own one raspberry pi and would like to experiment with both music and sensors, then the hybrid might be for you. If you own multiple raspberry pis and want to experiment with networking then mixing and matching the images is your best bet!
