@@ -4,6 +4,13 @@ The basic definition of a synthesizer is simply an electronic musical instrument
 * **What do you mean by "sensor unit"?**  
 A BlockyTalky sensor unit is a Raspberry Pi with the BrickPi shield attached.  
 
+* **How can I save my BlockyTalky code?**  
+Under "More options" click "Save code to computer". You'll end up with an XML file storing your program.  
+
+* **How can I upload a saved BlockyTalky program?**  
+Under "More options" click "Load code from computer". Select any saved BlockyTalky XML file.  
+
+Under "More options" click "Save code to computer". You'll end up with an XML file storing your program.  
 * **How can I change the octave of my note?**  
 It varies based on which method you are using to play notes. 
   * If you are using pitches, i.e. `play C` or `play A`, then by default the middle octave is `4`. `play C` is the same as `play C4`. So, if you want to play an octave higher than middle C you would write `play C5` and if you want to play an octave lower you write `play C3`.  
