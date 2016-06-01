@@ -1,3 +1,4 @@
+### General Questions  
 * **What do you mean by "BTU"?**  
 BTU stands for BlockyTalky unit and it is a general term for any device running BlockyTalky on it. There are two kinds of BTUs: synths and sensor units.
 
@@ -25,8 +26,9 @@ It varies based on which method you are using to play notes.
 * **Why can't I cue two motifs at the same time?**  
 This was an intentional BlockyTalky design choice to encourage users to learn about distributed systems, networking, and synchronization. In order to play two motifs at the same time, you need to run each motif simultaneously on two separate synths. The only way to play more than one sound at the same time is to use the `play chord` block.  
 
-* **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
-Currently, this is a meaningless error. It is possible that you are trying to cue/loop a motif that you have not defined yet. OR maybe you have defined the motif, but there is an error within it.
-
 * **How do I change the name of my BTU?**  
 Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.
+
+### Errors  
+* **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
+Currently, this is a meaningless error. It is possible that you are trying to cue/loop a motif that you have not defined yet. OR maybe you have defined the motif, but there is an error within it.
