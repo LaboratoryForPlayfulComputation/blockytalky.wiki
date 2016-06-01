@@ -1,5 +1,8 @@
-* **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
-Currently, this is a meaningless error. It is possible that you are trying to cue/loop a motif that you have not defined yet. OR maybe you have defined the motif, but there is an error within it.
+* **What do you mean by "synth"?**  
+The basic definition of a synthesizer is simply an electronic musical instrument. In BlockyTalky world, a synth is a Raspberry Pi that is capable of playing music.  
+
+* **What do you mean by "sensor unit"?**  
+A BlockyTalky sensor unit is a Raspberry Pi with the BrickPi shield attached.  
 
 * **How can I change the octave of my note?**  
 It varies based on which method you are using to play notes. 
@@ -8,4 +11,7 @@ It varies based on which method you are using to play notes.
   * If you are using MIDI, then just enter the correct value for the note and octave you want to play. Here is a nice reference page. On here octave 5 corresponds to our middle octave [http://www.electronics.dit.ie/staff/tscarff/Music_technology/midi/midi_note_numbers_for_octaves.htm](http://www.electronics.dit.ie/staff/tscarff/Music_technology/midi/midi_note_numbers_for_octaves.htm)  
 
 * **Why can't I cue two motifs at the same time?**  
-This was an intentional BlockyTalky design choice to encourage users to learn about distributed systems, networking, and synchronization. In order to play two motifs at the same time, you need to run each motif simultaneously on two separate synths. The only way to play more than one sound at the same time is to use the `play chord` block.
+This was an intentional BlockyTalky design choice to encourage users to learn about distributed systems, networking, and synchronization. In order to play two motifs at the same time, you need to run each motif simultaneously on two separate synths. The only way to play more than one sound at the same time is to use the `play chord` block.  
+
+* **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
+Currently, this is a meaningless error. It is possible that you are trying to cue/loop a motif that you have not defined yet. OR maybe you have defined the motif, but there is an error within it.
