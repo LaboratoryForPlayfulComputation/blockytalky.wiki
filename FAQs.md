@@ -7,6 +7,9 @@ The basic definition of a synthesizer is simply an electronic musical instrument
 * **What do you mean by "sensor unit"?**  
 A BlockyTalky sensor unit is a BTU with the BrickPi shield attached that has sensor support.  
 
+* **How do I run my BlockyTalky program?**  
+In the browser click the `Upload` button to upload your program to the BTU, then click the `Run` button to tell BlockyTalky to execute your code.  
+
 * **How can I save my BlockyTalky code?**  
 Under "More options" click "Save code to computer". You'll end up with an XML file storing your program.  
 
