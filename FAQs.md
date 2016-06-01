@@ -1,8 +1,11 @@
+* **What do you mean by "BTU"?**  
+BTU stands for BlockyTalky unit and it is a general term for any device running BlockyTalky on it. There are two kinds of BTUs: synths and sensor units.
+
 * **What do you mean by "synth"?**  
-The basic definition of a synthesizer is simply an electronic musical instrument. In BlockyTalky world, a synth is a Raspberry Pi that is capable of playing music.  
+The basic definition of a synthesizer is simply an electronic musical instrument. In BlockyTalky world, a synth is a BTU that is capable of playing music.  
 
 * **What do you mean by "sensor unit"?**  
-A BlockyTalky sensor unit is a Raspberry Pi with the BrickPi shield attached.  
+A BlockyTalky sensor unit is a BTU with the BrickPi shield attached that has sensor support.  
 
 * **How can I save my BlockyTalky code?**  
 Under "More options" click "Save code to computer". You'll end up with an XML file storing your program.  
@@ -21,3 +24,6 @@ This was an intentional BlockyTalky design choice to encourage users to learn ab
 
 * **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
 Currently, this is a meaningless error. It is possible that you are trying to cue/loop a motif that you have not defined yet. OR maybe you have defined the motif, but there is an error within it.
+
+* **How do I change the name of my BTU?**  
+Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.
