@@ -1,4 +1,4 @@
-### General Questions  
+### General  
 * **What do you mean by "BTU"?**  
 BTU stands for BlockyTalky unit and it is a general term for any device running BlockyTalky on it. There are two kinds of BTUs: synths and sensor units.
 
@@ -16,7 +16,11 @@ Under "More options" click "Save code to computer". You'll end up with an XML fi
 
 * **How can I upload a saved BlockyTalky program?**  
 Under "More options" click "Load code from computer". Select any saved BlockyTalky XML file.  
- 
+
+* **How do I change the name of my BTU?**  
+Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.  
+
+### Syntax  
 * **How can I change the octave of my note?**  
 It varies based on which method you are using to play notes. 
   * If you are using pitches, i.e. `play C` or `play A`, then by default the middle octave is `4`. `play C` is the same as `play C4`. So, if you want to play an octave higher than middle C you would write `play C5` and if you want to play an octave lower you write `play C3`.  
@@ -25,9 +29,6 @@ It varies based on which method you are using to play notes.
 
 * **Why can't I cue two motifs at the same time?**  
 This was an intentional BlockyTalky design choice to encourage users to learn about distributed systems, networking, and synchronization. In order to play two motifs at the same time, you need to run each motif simultaneously on two separate synths. The only way to play more than one sound at the same time is to use the `play chord` block.  
-
-* **How do I change the name of my BTU?**  
-Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.
 
 ### Errors  
 * **When I try to run my code I get an "System Error: No Motif Named: ______". What does this mean?**  
