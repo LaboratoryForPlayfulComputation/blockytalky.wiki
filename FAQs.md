@@ -1,4 +1,4 @@
-### General  
+### Vocabularly  
 * **What do you mean by "BTU"?**  
 BTU stands for BlockyTalky unit and it is a general term for any device running BlockyTalky on it. There are two kinds of BTUs: synths and sensor units.
 
@@ -8,6 +8,7 @@ The basic definition of a synthesizer is simply an electronic musical instrument
 * **What do you mean by "sensor unit"?**  
 A BlockyTalky sensor unit is a BTU with the BrickPi shield attached that has sensor support.  
 
+### General  
 * **How do I run my BlockyTalky program?**  
 In the browser click the `Upload` button to upload your program to the BTU, then click the `Run` button to tell BlockyTalky to execute your code.  
 
