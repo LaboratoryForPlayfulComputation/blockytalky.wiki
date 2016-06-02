@@ -8,7 +8,11 @@ The basic definition of a synthesizer is simply an electronic musical instrument
 3. **What do you mean by "sensor unit"?**  
 A BlockyTalky sensor unit is a BTU with the BrickPi shield attached that has sensor support.  
 
-### General  
+### Hardware    
+1. **How do I change the name of my BTU?**  
+Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.  
+
+### BlockyTalky programs  
 1. **How do I run my BlockyTalky program?**  
 In the browser click the `Upload` button to upload your program to the BTU, then click the `Run` button to tell BlockyTalky to execute your code.  
 
@@ -18,10 +22,7 @@ Under "More options" click "Save code to computer". You'll end up with an XML fi
 3. **How can I upload a saved BlockyTalky program?**  
 Under "More options" click "Load code from computer". Select any saved BlockyTalky XML file.  
 
-4. **How do I change the name of my BTU?**  
-Eject the SD card from your pi, insert it into your computer and find the file `hostname.txt` in the `coder_settings` folder. Whatever you write in that file will be the new name of your BTU.  
-
-### Syntax  
+### BlockyTalky syntax  
 1. **How can I change the octave of my note?**  
 It varies based on which method you are using to play notes. 
   * If you are using pitches, i.e. `play C` or `play A`, then by default the middle octave is `4`. `play C` is the same as `play C4`. So, if you want to play an octave higher than middle C you would write `play C5` and if you want to play an octave lower you write `play C3`.  
