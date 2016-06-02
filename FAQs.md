@@ -1,8 +1,8 @@
 ### Vocabularly  
-1. * **What do you mean by "BTU"?**  
+1. **What do you mean by "BTU"?**  
 BTU stands for BlockyTalky unit and it is a general term for any device running BlockyTalky on it. There are two kinds of BTUs: synths and sensor units.
 
-2. * **What do you mean by "synth"?**  
+2. **What do you mean by "synth"?**  
 The basic definition of a synthesizer is simply an electronic musical instrument. In BlockyTalky world, a synth is a BTU that is capable of playing music.  
 
 3. * **What do you mean by "sensor unit"?**  
