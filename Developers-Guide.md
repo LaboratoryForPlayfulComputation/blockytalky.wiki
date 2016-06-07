@@ -42,6 +42,8 @@ from the `blockytalky/` directory:
   
   
 # Enabling Sound  
-//work in progress//
-
+BlockyTalky currently runs SonicPi in the backend to produce sound. Anything past SonicPi v2.6 is incompatible 
+with BlockyTalky, but the downloads for those versions can be found here:  
+* Disk image for Mac users: http://sonic-pi.net/files/releases/v2.6.0/
+* Source code for Linux users: https://github.com/samaaron/sonic-pi/releases/tag/v2.6.0
 
