@@ -15,7 +15,7 @@ You may install these in a linux or Mac environment, but if you have Vagrant, Ch
 
 # Getting Started
 
-If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if on your host machine, then clone the repo at `git clone http://github.com/tufts-lpc/blockytalky_elixir && cd blockytalky_elixir/blockytalky`, then follow the remaining steps:
+If using the vagrant virtual machine cd to `/vagrant/blockytalky/` otherwise, if on your host machine, then clone the repo at `git clone https://github.com/LaboratoryForPlayfulComputation/blockytalky && cd blockytalky/blockytalky`, then follow the remaining steps:
 
 - `mix local.hex`
 - `mix deps.get` 
