@@ -4,7 +4,7 @@
 - elixir
 - npm  
 
-If you are using "apt-get", then the current version of node and npm are outdated. Once you've done a `sudo apt-get install` for all of the dependencies above, follow these steps:  
+If you are using Ubuntu, then the current version of node and npm are outdated. Once you've done a `sudo apt-get install` for all of the dependencies above, follow these steps:  
 * `sudo apt-get purge nodejs npm`  
 * `curl -sL https://deb.nodesource.com/setup | sudo bash -`  
 * `sudo apt-get install -y nodejs`  
