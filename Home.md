@@ -1,1 +1,1 @@
-Welcome to the blockytalky_elixir wiki!
+Welcome to the BlockyTalky wiki!
