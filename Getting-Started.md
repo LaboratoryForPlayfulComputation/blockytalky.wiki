@@ -1,9 +1,9 @@
 Hello! Welcome to the amazing world of BlockyTalky. If you are here you are probably wondering how to get started using BlockyTalky. If you get stuck at any time you can visit our [FAQ page](https://github.com/LaboratoryForPlayfulComputation/blockytalky/wiki/FAQs). Well, let's begin...  
 
-## Things you will need
+## 1. Things you will need
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
-* [BrickPi](http://www.dexterindustries.com/brickpi/) board if you wish to have support for LEGO sensors, if you just want to make music without sensors then you don't need it
+* [BrickPi](http://www.dexterindustries.com/brickpi/) or [GrovePi](https://www.dexterindustries.com/grovepi/) board if you wish to have support for either LEGO or Grove sensors, if you just want to make music without sensors then you don't need it
 * Downloaded and unzipped BlockyTalky image. You have three different images to choose from. 
   * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://goo.gl/y04KK0)  
   * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/z2uPt3)  
@@ -12,7 +12,7 @@ Hello! Welcome to the amazing world of BlockyTalky. If you are here you are prob
 If you only own one raspberry pi and would like to experiment with both music and sensors, then the hybrid might be for you. If you own multiple raspberry pis and want to experiment with networking then mixing and matching the images is your best bet!
 
 
-## Installation
+## 2. Installation
 * Install Etcher, an OS image flasher available for Linux, Windows, and OSX http://www.etcher.io/
 * Pop SD card out of the pi and insert into your computer using a microSD card reader
 * Run Etcher
@@ -22,7 +22,7 @@ If you only own one raspberry pi and would like to experiment with both music an
 * Safely eject SD Card when done  
 * Insert SD Card into the pi and insert your USB WiFi adapter into a free USB port on the pi
 
-##Getting Connected
+## 3. Getting Connected
 
 ####Getting on the same network as the Pi
 * If the above steps were successful, when the Pi is booted up a network named "CoderConfig" should show up on your list of available networks 
@@ -49,7 +49,7 @@ At this point we can only use BlockyTalky in our browser when we are connected t
 * Disconnect from the CoderConfig network and connect to the network you chose in the previous step
 * If things worked correctly you should be able to connect to BlockyTalky using your new URL and wifi network. Yay!
 
-## Writing your first BlockyTalky program
+## 4. Writing your first BlockyTalky program
 ####BlockyTalky Jargon
 Here's a few terms you should know before we continue:  
 
