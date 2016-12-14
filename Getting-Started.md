@@ -4,10 +4,13 @@ Hello! Welcome to the amazing world of BlockyTalky. If you are here you are prob
 * Raspberry pi + an SD card
 * USB WiFi adapter ([these](http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/global/wireless_adapters_n150/ew-7811un) work great) 
 * [BrickPi](http://www.dexterindustries.com/brickpi/) or [GrovePi](https://www.dexterindustries.com/grovepi/) board if you wish to have support for either LEGO or Grove sensors, if you just want to make music without sensors then you don't need it
-* Downloaded and unzipped BlockyTalky image. You have three different images to choose from. 
-  * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://goo.gl/y04KK0)  
-  * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/z2uPt3)  
-  * The "hybrid" image supports both music and sensors. Download hybrid image [here](https://goo.gl/70Ys9B)  
+* Downloaded and unzipped BlockyTalky image. You have several different images to choose from depending on your hardware and programming needs. 
+  * BrickPi + BlockyTalky
+    * The "synth" image supports composing and playing music, but no support for communicating with sensors. Download synths image [here](https://goo.gl/y04KK0)  
+    * The "sensors" image supports sensor communication but not playing music. Download sensors image [here](https://goo.gl/z2uPt3)  
+    * The "hybrid" image supports both music and sensors. Download hybrid image [here](https://goo.gl/70Ys9B)  
+  * GrovePi + BlockyTalky
+    * Download image [here](https://drive.google.com/file/d/0B9_6eGUCtKeqbVZvSzVJUDB3YTQ/view?usp=sharing)
 
 If you only own one raspberry pi and would like to experiment with both music and sensors, then the hybrid might be for you. If you own multiple raspberry pis and want to experiment with networking then mixing and matching the images is your best bet!
 
