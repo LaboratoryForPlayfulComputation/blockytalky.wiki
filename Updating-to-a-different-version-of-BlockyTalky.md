@@ -14,5 +14,5 @@ In this example my device will be named "Borpo", replace "Borpo" with the name o
 1. `ssh pi@borpo` (you may need to do pi@borpo.local or pi@borpo.lpc, pw: Letmein!)
 2. `cd`
 3. `chmod +x update_hybrid.sh`
-4. `sudo ./update_hybrid`
+4. `sudo ./update_hybrid.sh`
 5. Once the script is finished, run `sudo reboot`
