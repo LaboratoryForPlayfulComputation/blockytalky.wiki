@@ -29,18 +29,17 @@ If you only own one raspberry pi and would like to experiment with both music an
 
 ####Getting on the same network as the Pi
 * If the above steps were successful, when the Pi is booted up a network named "CoderConfig" should show up on your list of available networks 
-* Go to network preferences and connect to the CoderConfig wifi
-* To test your connection point your browser to http://coder/, the BlockyTalky web interface should appear
-
-####Renaming your Pi
-* insert the SD into your computer, and edit the file `/coder_settings/hostname.txt`
-* update it with the name you'd like to name the device (ex. "bubbles")
-* Now, once the Pi finishes booting up, instead of pointing your browser to http://coder/ you will now be able to replace coder with whatever you updated the hostname to (ex. http://bubbles/)
+* Connect to the CoderConfig wifi  
+* Go to Network Preferences and find the IP address of your device (ex. 192.168.27.22) 
+* Open a web browser 
+* Replace the last digits of the IP address you copied with a 1 (for example if the IP was 192.168.27.22, use 192.168.27.1)
+* Type the new IP address in your browser bar
+* The BlockyTalky web interface should appear
 
 ####Changing the Pi's default WiFi network
 At this point we can only use BlockyTalky in our browser when we are connected to the CoderConfig wifi network, but we can change this so that we can use BlockyTalky with ANY available WiFi network (however, networks that use login portals through a browser will not work).
 
-* Point your browser to the URL you've been using in the previous steps (ex. http://bubbles/)
+* If the steps above worked, then you'll see the BlockyTalky web page
 * In the upper right hand corner of the page, click "More Options" and select "Coder" from the list of options
 * This will navigate you to the Coder Configuration page
   * Your browser may barf at you and tell you your connection is unsafe, but don't worry about this and tell your browser to let you continue to the site
@@ -51,6 +50,11 @@ At this point we can only use BlockyTalky in our browser when we are connected t
   * Coder will take a minute or two to reconfigure and reboot
 * Disconnect from the CoderConfig network and connect to the network you chose in the previous step
 * If things worked correctly you should be able to connect to BlockyTalky using your new URL and wifi network. Yay!
+
+####Renaming your Pi (Optional)
+* insert the SD into your computer, and edit the file `/coder_settings/hostname.txt`
+* update it with the name you'd like to name the device (ex. "bubbles")
+* Now, once the Pi finishes booting up, instead of pointing your browser to http://coder/ you will now be able to replace coder with whatever you updated the hostname to (ex. http://bubbles/)
 
 ## 4. Writing your first BlockyTalky program
 ####BlockyTalky Jargon
