@@ -1,8 +1,8 @@
 2 options:
-  *  Re-image your Pi's SD card (must be >= 8GB card) with the latest image of BlockyTalky for Pi3
-    * image here
-    * instructions here
-  *  Start from a blank Raspbian image which can be downloaded here 
+  * Re-image your Pi's SD card (must be >= 8GB card) with the latest image of BlockyTalky for Pi3
+      * image here
+      * instructions here
+  * Start from a blank Raspbian image which can be downloaded here 
 
 Setting up BlockyTalky on clean Raspberry Pi 3 (Raspbian Lite OS)
 
