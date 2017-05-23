@@ -1,10 +1,9 @@
 2 options:
   * Re-image your Pi's SD card (must be >= 8GB card) with the latest image of BlockyTalky for Pi3
-      * image here
-      * instructions here
-  * Start from a blank Raspbian Lite OS image which can be downloaded here 
+      * image [here]() (LINK IS BROKEN FOR NOW)
+  * Start from scratch
 
-### Setting up BlockyTalky on a Pi3 (from scratch)
+### Setting up BlockyTalky on a Pi3 from scratch
 
 #### Download the following
   * Go [here](https://github.com/LaboratoryForPlayfulComputation/blockytalky/releases) to download the version of BlockyTalky you'd like to use 
