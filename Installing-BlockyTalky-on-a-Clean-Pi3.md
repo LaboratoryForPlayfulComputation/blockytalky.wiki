@@ -6,10 +6,18 @@
 
 ### Setting up BlockyTalky on a Pi3 (from scratch)
 
+#### Download the following
+  * Go [here](https://github.com/LaboratoryForPlayfulComputation/blockytalky/releases) to download the version of BlockyTalky you'd like to use 
+  * This [script](https://drive.google.com/file/d/0B9_6eGUCtKeqZGdZMEMyMnE5LVk/view?usp=sharing) that will help with installing BlockyTalky later on
+
+#### Get the Raspbian Jessie Lite OS
+  * Download the image [here](https://www.raspberrypi.org/downloads/raspbian/) and then flash your Pi's SD card
+
 #### Get connected
   * enable ssh on the Pi
       * the newest version of Raspbian Lite has ssh disabled by default
       * this can be fixed by simply creating an empty file named `ssh` in the boot partition of the flashed SD card
+      * just insert the Pi's SD card into your computer to do this
   * connect Pi to router
   * open terminal
   * run `ssh pi@raspberrypi.local` (password = raspberry)
@@ -30,6 +38,7 @@
 
 #### Installing GrovePi
   * connect GrovePi shield to pi
+  * ssh into the Pi, `ssh pi@<whatever_you_named_your_pi_earlier>.local` (password: "Letmein!")
   * run the following commands on the pi
       * `sudo apt-get install git`
       * `mkdir ~/Desktop; cd ~/Desktop`
@@ -37,6 +46,7 @@
       * `cd ~/Desktop/GrovePi/Script`
       * `sudo chmod +x install.sh`
       * `sudo ./install.sh`
+  * run `exit`
 
 #### Installing BlockyTalky
   * first you need to get a BlockyTalky release onto the Pi
@@ -55,3 +65,5 @@
   * run the following commands on the pi
       * `sudo crontab -e`
       * add the line `/opt/blockytalky/bin/blockytalky start &`
+  * run `sudo reboot`
+  * After about a minute if you are connected to the same wifi as the Pi then you should be able to type `<whatever_you_named_your_pi_earlier>.local/` into your browser and the BlockyTalky interface should appear
