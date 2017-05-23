@@ -49,14 +49,12 @@
 
 #### Installing BlockyTalky
   * first you need to get a BlockyTalky release onto the Pi
-      * open terminal on your computer
+      * open terminal on your computer and `cd` into the directory of where you downloaded the blockytalky.tar.gz file earlier
       * run `scp blockytalky.tar.gz pi@<whatever_you_named_your_pi_earlier>.local:~`
+      * `cd` into the directory of where you downloaded the update_sensor_unit.sh file earlier
       * run `scp update_sensor_unit.sh pi@<whatever_you_named_your_pi_earlier>.local:~`
   * ssh into the pi, `ssh pi@<whatever_you_named_your_pi_earlier>.local` (password: "Letmein!")
   * run the following commands on the pi
-      * `scp blockytalky.tar.gz pi@name.local:~`
-      * `scp update.sh pi@name.local:~`
-      * `ssh pi@name.local`
       * `sudo chmod +x update_sensor_unit.sh`
       * `sudo ./update_sensor_unit.sh`
 
