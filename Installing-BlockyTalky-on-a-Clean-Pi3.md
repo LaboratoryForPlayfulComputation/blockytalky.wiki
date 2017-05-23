@@ -7,25 +7,28 @@
 ### Setting up BlockyTalky on a Pi3 (from scratch)
 
 #### Get connected
-  * enable ssh by adding a file named "ssh" to the boot partition of the flashed SD card
-  * connect to router via ethernet
-  * ssh pi@raspberrypi.local (password = raspberry)
-  * run passwd command and change password to "Letmein!"
-  * expand filesystem
-  * change hostname
-  * edit file /etc/wpa_supplicant/wpa_supplicant.conf
+  * enable ssh on the Pi
+      * the newest version of Raspbian Lite has ssh disabled by default
+      * this can be fixed by simply creating an empty file named `ssh` in the boot partition of the flashed SD card
+  * connect Pi to router
+  * open terminal
+  * run `ssh pi@raspberrypi.local` (password = raspberry)
+  * run `passwd` and change password to "Letmein!"
+  * run `sudo raspi-config` and select the option expand filesystem
+  * run `sudo raspi-config` and select change hostname, rename the pi to whatever you want
+  * run `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf` and modify it to have the following:
+        `
+	country=US  
+	ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev  
+	update_config=1  
+  
+	network={  
+	    ssid="LPC"  
+	    psk="Letmein!"  
+	}  
 `
-	country=US
-	ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-	update_config=1
-
-	network={
-	    ssid="LPC"
-	    psk="Letmein!"
-	}
-`
-  * insert USB wifi dongle & unplug ethernet cable
-  * reboot pi
+  * insert USB wifi dongle & unplug ethernet cable (Pi3 has onboard wifi but currently these instructions do not allow you to use it)
+  * reboot pi with `sudo reboot`
 
 #### Installing GrovePi
   * connect GrovePi shield to pi
