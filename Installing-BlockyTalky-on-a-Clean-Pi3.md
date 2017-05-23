@@ -6,7 +6,7 @@
 ### Setting up BlockyTalky on a Pi3 from scratch
 
 #### Download the following
-  * Go [here](https://github.com/LaboratoryForPlayfulComputation/blockytalky/releases) to download the version of BlockyTalky you'd like to use 
+  * Go [here](https://github.com/LaboratoryForPlayfulComputation/blockytalky/releases) to download the tarball of the version of BlockyTalky you'd like to use 
   * This [script](https://drive.google.com/file/d/0B9_6eGUCtKeqZGdZMEMyMnE5LVk/view?usp=sharing) that will help with installing BlockyTalky later on
 
 #### Get the Raspbian Jessie Lite OS
