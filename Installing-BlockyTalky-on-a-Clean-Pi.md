@@ -1,3 +1,5 @@
+For instructions for installing BlockyTalky on a Pi3 go [here](https://github.com/LaboratoryForPlayfulComputation/blockytalky/wiki/Installing-BlockyTalky-on-a-Clean-Pi3).
+
 # Quick Install
 Checklist:
 - Install Latest BlockyTalky release and run on boot
