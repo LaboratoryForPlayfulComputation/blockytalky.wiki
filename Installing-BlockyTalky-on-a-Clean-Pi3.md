@@ -38,13 +38,14 @@
       * `sudo ./install.sh`
 
 #### Installing BlockyTalky
-scp blockytalky.tar.gz pi@name.local:~
-scp update.sh pi@name.local:~
-ssh pi@name.local
-sudo chmod +x update.sh
-sudo ./update.sh
+  * run the following commands on the pi
+      * `scp blockytalky.tar.gz pi@name.local:~`
+      * `scp update.sh pi@name.local:~`
+      * `ssh pi@name.local`
+      * `sudo chmod +x update.sh`
+      * `sudo ./update.sh`
 
 #### Starting BlockyTalky on boot
-run
-    * sudo crontab -e
-    * add the line "/opt/blockytalky/bin/blockytalky start &" 
+  * run the following commands on the pi
+      * `sudo crontab -e`
+      * add the line `/opt/blockytalky/bin/blockytalky start &`
