@@ -24,8 +24,7 @@
 	network={  
 	    ssid="LPC"  
 	    psk="Letmein!"  
-	}
-``` 
+	}```
   * insert USB wifi dongle & unplug ethernet cable (Pi3 has onboard wifi but currently these instructions do not allow you to use it)
   * reboot pi with `sudo reboot`
 
