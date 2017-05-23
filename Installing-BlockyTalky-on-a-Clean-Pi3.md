@@ -45,7 +45,7 @@
       * `cd ~/Desktop/GrovePi/Script`
       * `sudo chmod +x install.sh`
       * `sudo ./install.sh`
-  * edit /boot/config.txt and uncomment the line: dtparam=i2c_arm=on
+  * edit `/boot/config.txt` and uncomment the line: `dtparam=i2c_arm=on`
   * run `exit`
 
 #### Installing BlockyTalky
