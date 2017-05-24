@@ -1,6 +1,6 @@
 2 options:
   * Re-image your Pi's SD card (must be >= 8GB card) with the latest image of BlockyTalky for Pi3
-      * image [here]() (LINK IS BROKEN FOR NOW)
+      * image [here](https://drive.google.com/file/d/0B9_6eGUCtKeqNm55amFQYV9Ca00/view?usp=sharing)
   * Start from scratch
 
 ### Setting up BlockyTalky on a Pi3 from scratch
