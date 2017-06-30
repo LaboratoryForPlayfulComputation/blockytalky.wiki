@@ -25,6 +25,7 @@ To add a block to an existing category:
 
 * Add the block definition to the corresponding subtemplate
 * Look at existing subtemplates for examples or check out [Google Blockly Toolbox Documentation](https://developers.google.com/blockly/installation/toolbox)
+* [Block Generator](https://blockly-demo.appspot.com/static/demos/blockfactory/index.html)
 
 ## Creating a New Block Type
 
